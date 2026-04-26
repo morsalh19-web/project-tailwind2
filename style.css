@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+body,html{
+    overflow-x: hidden;
+}
+.image{
+    background-size: 100% 580px;
+    background-image: url(download\ \(1\).png.jfif);
+}
+.p1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.photo{
+    background-size: 100% 250px;
+}
+.photo1{
+    background-image: url(download\ \(3\).png.jfif);
+    background-size: 100% 450px;
+}
+.p2{
+    font-family: "Style Script", cursive;
+}

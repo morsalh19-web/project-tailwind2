@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome/fontawesome/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Momo+Signature&family=Ms+Madi&family=Nosifer&family=Pattaya&family=Playwrite+CU:wght@100..400&family=Playwrite+VN+Guides&family=Style+Script&family=Waterfall&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- navar -->
+    <nav class="bg-black">
+        <div class="max-x-7x1 mx-auto">
+            <div class="flex justify-start item-center h-16">
+                <div class="logo ml-[5%]">
+                    <p class="text-3xl mt-3 text-white">FashionStore</p>
+                </div>
+                <div class="space-x-6 hidden sm:flex ml-[47%] mt-4 text-white">
+                    <a href="" class="text-[18px]">Home</a>
+                    <a href="" class="text-[18px]">Shop</a>
+                    <a href="" class="text-[18px]">About</a>
+                    <a href="" class="text-[18px]">Contact</a>
+                </div>
+                <button class="btn hover:bg-[#e67300] transition-all duration-[1.5s] hidden sm:flex rounded border pr-3 pl-3 h-[30px] text-center text-[18px] text-white mt-4 ml-5">Login</button>
+                <svg class="border-l ml-2 p-1 mt-4" height="35px" width="35px" version="1.1" id="_x32_" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <style type="text/css"> .st0{fill:#ffffff;} </style> <g> <path class="st0" d="M494.365,133.438c-11.528-15.738-29.35-25.678-48.804-27.219L126.245,80.918l-3.129-17.749 c-5.252-29.676-28.858-52.657-58.671-57.066L24.597,0.187C15.093-1.209,6.253,5.359,4.84,14.846 c-1.409,9.512,5.158,18.356,14.658,19.761v-0.008l39.861,5.907c14.97,2.218,26.868,13.785,29.501,28.71l54.009,306.134 c5.073,28.735,30.027,49.669,59.206,49.678h221.971c9.606,0,17.394-7.792,17.394-17.39c0-9.607-7.788-17.398-17.394-17.398H202.075 c-12.282,0.009-22.813-8.836-24.946-20.934l-5-28.349h244.879c31.234,0,58.346-21.55,65.367-52.005l23.258-100.767 c1.151-5,1.717-10.06,1.717-15.086C507.35,158.962,502.88,145.04,494.365,133.438z M319.692,125.33l72.469,5.745v180.898h-72.469 V125.33z M296.502,311.973h-72.47V117.752l72.47,5.746V311.973z M131.451,110.415l69.395,5.496v196.062h-33.833L131.451,110.415z M477.378,181.668l-23.245,100.776c-3.986,17.278-19.385,29.53-37.125,29.53h-1.657V132.916l27.926,2.208 c11.049,0.866,21.174,6.516,27.706,15.447c4.838,6.592,7.381,14.495,7.381,22.526C478.363,175.949,478.038,178.809,477.378,181.668 z"></path> <path class="st0" d="M215.346,450.165c-17.076,0-30.909,13.853-30.909,30.926c0,17.073,13.832,30.909,30.909,30.909 c17.078,0,30.927-13.836,30.927-30.909C246.273,464.018,232.423,450.165,215.346,450.165z"></path> <path class="st0" d="M381.539,450.165c-17.073,0-30.913,13.853-30.913,30.926c0,17.073,13.84,30.909,30.913,30.909 c17.072,0,30.922-13.836,30.922-30.909C412.461,464.018,398.612,450.165,381.539,450.165z"></path> </g> </g></svg>               
+                 <button onclick="toggle()" class="sm:hidden bg-white">
+                    <svg xmlns="http://www.w3.org/2000/svg"
+                     width="30" height="24"
+                     viewBox="0 0 30 24"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="3"
+                     stroke-linecap="round">
+                     <line x1="3" y1="6"  x2="27" y2="6" />
+                     <line x1="3" y1="12" x2="27" y2="12" />
+                     <line x1="3" y1="18" x2="27" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <!-- MOBILE -->
+            <div class="hidden bg-gray-200 sm:hidden" id="mydiv">
+                <a href="" class="text-[18px] block text-center mt-1">Home</a>
+                <a href="" class="text-[18px] block text-center mt-2 sm:ml-4">Shop</a>
+                <a href="" class="text-[18px] block text-center mt-2 sm:ml-4">About</a>
+                <a href="" class="text-[18px] block text-center mt-2 sm:ml-4">Contact</a>
+                <button class="btn transition-all duration-[1.5s] ml-[44%] mt-2 sm:ml-2 rounded border border-black text-black pr-3 pl-3 h-[30px] text-[18px] hover:bg-[#e67300]">Login</button>
+            </div>
+        </div>
+    </nav>
+    <!-- page 1 -->
+    <div class="grid grid-cols-1">
+        <div class="image w-[100%] h-[580px]">
+            <div class="div1 -mt-[8%] float-left w-[100%] h-[687.5px] bg-[rgba(0, 0, 0, 0.192)]">
+                <p class="text-white text-5xl sm:text-7xl sm:ml-[8%] mt-[30%] sm:mt-[16%] ml-2 p1">New Season
+                 <br>
+                 Arrivals
+                </p>
+                <p class="text-gray-500 sm:ml-[8%] mt-2 sm:text-[20px] ml-2">Discover the latest trennds</p>
+                <button class="bg-[#4d3319] rounded sm:w-[9%] h-[40px] text-[20px] p-1 ml-2
+                  text-white hover:bg-orange-900 sm:ml-[8%] mt-[2%] transition-all duration-[2s]">Shop Now
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- page 2 -->
+     <div class="grid grid-cols-1 h-20">
+        <p class="text-2xl text-center mt-5">Featured Products</p>
+        <hr class="border border-black w-52 mx-auto">
+     </div>
+     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 space-y-6 sm:space-y-0 sm:space-x mt-5 h-[300px]">
+        <div class="bg-white text-center w-[55%] h-[280px] mx-auto sm:ml-[65%] shadow-lg">
+            <div class="photo w-[100%] h-[200px] bg-gray-200 bg-[url(IMG_۲۰۲۶۰۱۰۳_۲۰۵۴۴۱.png)]">
+            </div>
+            <p class="text-2xl mt-2">Cozy Sweater</p>
+            <p class="text-2xl mt-1">$49.99</p>
+        </div>
+        <div class="bg-white text-center w-[55%] h-[280px] mx-auto sm:ml-[25%] shadow-lg">
+            <div class="photo w-[100%] h-[200px] bg-gray-200 bg-[url(IMG_۲۰۲۶۰۱۰۳_۲۰۵۴۵۹.png)]">
+            </div>
+            <p class="text-2xl mt-2">Denim Jacket</p>
+            <p class="text-2xl mt-1">$69.99</p>
+        </div>
+        <div class="bg-white text-center w-[55%] h-[280px] mx-auto sm:-ml-[15%] shadow-lg">
+            <div class="photo w-[100%] h-[200px] bg-gray-200 bg-[url(file_00000000087c71fdb1d53c70c7ecbaa1.png)]">
+            </div>
+            <p class="text-2xl mt-2">Stylish Dress</p>
+            <p class="text-2xl mt-1">$69.99</p>
+        </div>
+     </div>
+     <!-- page 3 -->
+     <div class="grid grid-cols-1 mt-[95%] sm:mt-auto">
+        <div class="photo1 w-[100%] h-[400px]">
+            <div class="div2 float-left w-[100%] h-[400px] bg-[rgb(65, 64, 64)]">
+                <p class="text-white text-7xl mt-[5%] ml-16 p2">Summer Sale!</p>
+                <hr class="border w-[50%] sm:w-[25%] ml-16">
+                <p class="text-white text-4xl mt-2 ml-[17%] sm:ml-[9%]">Up to 50% Off</p>
+                <button class="bg-[#4d3319] rounded sm:w-[9%] h-[40px] text-[20px] p-1 ml-2
+                  text-white hover:bg-orange-900 ml-[25%] sm:ml-[13%] mt-[2%] transition-all duration-[2s]">Shop Now
+                </button>
+            </div>
+        </div>
+     </div>
+     <!-- page 4 -->
+     <div class="grid grid-cols-1 sm:grid-cols-3 h-[250px]">
+        <div class="div4-1 bg-[#4d3319] text-white">
+            <p class="ml-20 mt-10 text-[20px]"><strong>Quick Links</strong></p>
+            <hr class="w-[70%] sm:w-[70%] ml-20">
+            <p class="ml-20 mt-3">Home</p>
+            <p class="ml-20 mt-2">Shop</p>
+            <p class="ml-20 mt-2">About</p>
+            <p class="ml-20 mt-2">Contact</p>
+        </div>
+        <div class="div4-2 bg-[#4d3319] text-white">
+            <p class="mt-10 sm:ml-0 ml-20 text-[20px]"><strong>Costomer Service</strong></p>
+            <hr class="w-[70%] sm:w-[70%] sm:ml-0 ml-20">
+            <p class="mt-3 sm:ml-0 ml-20">FAQ</p>
+            <p class="mt-2 sm:ml-0 ml-20">Shipping</p>
+            <p class="mt-2 sm:ml-0 ml-20">Returns</p>
+            <p class="mt-2 sm:ml-0 ml-20">Support</p>
+        </div>
+        <div class="div4-3 bg-[#4d3319] text-white h-32 sm:h-auto">
+            <p class="mt-10 sm:ml-0 ml-20 text-[20px]"><strong>Follow Us</strong></p>
+            <hr class="w-[70%] sm:w-[70%] sm:ml-0 ml-20">
+            <a href="">
+                <i class="fab fa-twitter bg-white border p-2 rounded-full mt-2 text-black sm:ml-0 ml-20
+                 hover:text-white hover:bg-[#744d25] hover:border-[#744d25] transition-all duration-[1.5s]"></i>
+            </a>
+            <a href="">
+                <i class="fab fa-instagram bg-white border p-2 rounded-full mt-2 text-black
+                 hover:text-white hover:bg-[#744d25] hover:border-[#744d25] transition-all duration-[1.5s]"></i>
+            </a>
+            <a href="">
+                <i class="fab fa-youtube bg-white border p-2 rounded-full mt-2 text-black text-[15px]
+                 hover:text-white hover:bg-[#744d25] hover:border-[#744d25] transition-all duration-[1.5s]"></i>
+            </a>
+            <a href="">
+                <i class="fab fa-linkedin-in bg-white border p-2 rounded-full mt-2 text-black 
+                hover:text-white hover:bg-[#744d25] hover:border-[#744d25] transition-all duration-[1.5s]"></i>
+            </a>
+        </div>
+     </div>
+     <hr class="border border-[#744d25] mt-[44%] sm:mt-auto">
+     <div class="grid grid-cols-1 bg-[#3a2613] h-20">
+        <p class="text-white text-center mt-5">© 2024 FashionStore.All rights reserved</p>
+     </div>
+
+
+     <!-- script nabar -->
+    <script>
+        function toggle() {
+          document.getElementById("mydiv").classList.toggle("hidden");
+        }
+    </script>
+</body>
+</html>
